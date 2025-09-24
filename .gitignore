@@ -1,0 +1,59 @@
+# =======================
+# 📦 Node.js (Backend & Frontend)
+# =======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =======================
+# ⚙️ Environment Variables
+# =======================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =======================
+# ⚛️ Frontend Build (React/Vite)
+# =======================
+dist/
+build/
+.cache/
+.next/
+out/
+*.tsbuildinfo
+
+# =======================
+# 💾 Logs & PIDs
+# =======================
+logs
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# =======================
+# 🖼️ OS / Editor Files
+# =======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =======================
+# 🚀 Misc
+# =======================
+coverage/
+*.tgz
+*.bak
+*.tmp
+*.temp
+*.local
